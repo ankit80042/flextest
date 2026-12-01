@@ -13,3 +13,4 @@
 -- flextest19
 -- flextest20
 -- flextest21
+-- flextest22
