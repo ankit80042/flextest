@@ -1,0 +1,5 @@
+---
+fileName: "test98.txt"
+replacements:
+  - stringToReplace: "TEST_PLACEHOLDER"
+    replaceWithString: "FROM_GITHUB"
